@@ -2,7 +2,7 @@
 
 My portfolio as a mechanical engineering student at DTU: CAD, prototypes, simulation and sound.
 
-Live site: https://<your-github-username>.github.io
+Live site: https://<kevinokyerefrimpong>.github.io
 
 ## Structure
 - `index.html` – the whole site
