@@ -1,6 +1,6 @@
 # Kevin Frimpong – Portfolio
 
-My portfolio as a mechanical engineering student at DTU: CAD, prototypes, simulation and sound.
+My portfolio as a mechanical engineering student at DTU: CAD, prototypes, simulation and signal processing.
 
 Live site: https://kevinokyerefrimpong.github.io
 
